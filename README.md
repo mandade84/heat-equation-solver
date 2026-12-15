@@ -22,9 +22,6 @@ with initial condition:
 
 u(x, 0) = exp(-x^2), alpha = 1.
 
-Project Structure
-
-
 Results
 
 The PINN achieves a mean absolute error (MAE) of approximately 0.00205 against the analytical solution on the evaluated test set.
