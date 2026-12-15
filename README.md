@@ -24,14 +24,6 @@ u(x, 0) = exp(-x^2), alpha = 1.
 
 Project Structure
 
-heat-equation-solver/
-├── notebooks/
-│   ├── 01_analytical_solution.ipynb
-│   ├── 02_numerical_solution.ipynb
-│   ├── 03_pinn_heat_equation.ipynb
-│   └── 04_pinn_hessian_analysis.ipynb
-├── README.md
-└── .gitignore
 
 Results
 
